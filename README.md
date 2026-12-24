@@ -13,7 +13,7 @@ The robot above is walking through my papers. Each one gets a world taken from i
 
 ## Pick a world
 
-Click a picture for the film and the page. RoadFury and the space race open the paper for now.
+Click a picture for the film and the page.
 
 <table>
 <tr>
@@ -24,10 +24,10 @@ Click a picture for the film and the page. RoadFury and the space race open the 
 <tr>
 <td><a href="https://technoob05.github.io/WBPrior-page/"><img src="worlds/wbprior.jpg" alt="Detective board with photos and red string"></a><br><b>A detective board.</b> The photo is damaged. The layout still gives the place away.<br><sub>ICLR 2027, first author</sub></td>
 <td><a href="https://technoob05.github.io/skypart-page/"><img src="worlds/skypart.jpg" alt="Drone display matching a photo to a satellite map"></a><br><b>A drone display.</b> No satellite signal, bad weather, and still on the map.<br><sub>NeurIPS 2026</sub></td>
-<td><a href="https://doi.org/10.1109/icst69053.2026.00071"><img src="worlds/roadfury.jpg" alt="Folk woodblock print: a road that is a dragon"></a><br><b>A Dong Ho woodblock print.</b> Every road is a dragon. Test the wild ones first.<br><sub>ICST 2026</sub></td>
+<td><a href="https://technoob05.github.io/roadfury-page/"><img src="worlds/roadfury.jpg" alt="Folk woodblock print: a road that is a dragon"></a><br><b>A Dong Ho woodblock print.</b> Every road is a dragon. Test the wild ones first.<br><sub>ICST 2026</sub></td>
 </tr>
 <tr>
-<td><a href="https://arxiv.org/abs/2608.01193"><img src="worlds/ai-race.jpg" alt="Space race sewn on denim"></a><br><b>A space race sewn on denim.</b> People take almost every route. Most models keep to a few.<br><sub>arXiv 2026</sub></td>
+<td><a href="https://technoob05.github.io/ai-race-page/"><img src="worlds/ai-race.jpg" alt="Space race sewn on denim"></a><br><b>A space race sewn on denim.</b> People take almost every route. Most models keep to a few.<br><sub>arXiv 2026</sub></td>
 <td><a href="https://technoob05.github.io/memres-page/"><img src="worlds/memres.jpg" alt="Radio repair shop on a matchbox label"></a><br><b>A radio repair shop.</b> Old programs come back to life. The language model is asked last.<br><sub>FSE Companion 2026</sub></td>
 <td><a href="https://technoob05.github.io/pr-triage-page/"><img src="worlds/pr-triage.jpg" alt="Hospital waiting room full of robots"></a><br><b>A night shift.</b> Which pull request written by an AI will take the most care?<br><sub>MSR 2026</sub></td>
 </tr>
