@@ -46,4 +46,6 @@ Click a picture for the film and the page.
 
 I run [Learning AI with Losers](https://facebook.com/learningaiwithlosers), a free community where people learn AI in Vietnamese and nobody has to pretend it is easy.
 
+I also offer [AI agent debugging](https://technoob05.github.io/fix/) for one reproducible problem, with a tested fix and a handoff note.
+
 <sub>These papers are team work. The authors are on every page. The banner is one SVG file, drawn with the films' own scenes.</sub>
